@@ -1,0 +1,16 @@
+name: jrpg_prototype
+description: A new Flutter Flame JRPG prototype.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.15.0
+  provider: ^6.1.1
+  
+flutter:
+  uses-material-design: true
